@@ -1,0 +1,6 @@
+{
+  "name": "WallGuard",
+  "description": "Professional Android Firewall supporting Root and No-Root (VPN) modes with advanced scheduling, connection request dialogs, speed tracking, usage statistics, and backup/restore capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
